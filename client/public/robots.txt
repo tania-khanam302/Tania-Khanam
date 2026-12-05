@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tania-xi.vercel.app/sitemap.xml
 
